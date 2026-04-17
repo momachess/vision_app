@@ -1,0 +1,76 @@
+config:
+  name: "vision_app_config"
+  version: "1.0"
+
+simulation:
+  cycle_ms: 750
+  image_folder: "images"
+
+machine:
+  num_cameras: 3
+  num_supervisors: 3
+  positions: 36
+  camera_backend: sim
+  plc_backend: sim
+
+cameras:
+  defaults:
+    width: 640
+    height: 480
+    frames_per_image: 1
+  list:
+    - serial: ""
+      width: 640
+      height: 480
+      frames_per_image: 1
+    - serial: ""
+      width: 640
+      height: 480
+      frames_per_image: 1
+    - serial: ""
+      width: 640
+      height: 480
+      frames_per_image: 1
+
+shifts:
+  - enabled: 1
+    start_hour: 6
+    start_min: 0
+  - enabled: 1
+    start_hour: 14
+    start_min: 0
+  - enabled: 1
+    start_hour: 22
+    start_min: 0
+
+supervisors:
+  - name: "Supervisor 1"
+    camera_serial: "CAM1"
+    pair_index: 1
+    gauge_import_enabled: 1
+    position_offset: 0
+    margin_x: 0
+    margin_y: 0
+    margin_w: 0
+    margin_h: 0
+    scale_factor: 1.0
+  - name: "Supervisor 2"
+    camera_serial: "CAM1"
+    pair_index: 1
+    gauge_import_enabled: 1
+    position_offset: 0
+    margin_x: 0
+    margin_y: 0
+    margin_w: 0
+    margin_h: 0
+    scale_factor: 1.0
+  - name: "Supervisor 3"
+    camera_serial: "CAM2"
+    pair_index: -1
+    gauge_import_enabled: 1
+    position_offset: 0
+    margin_x: 0
+    margin_y: 0
+    margin_w: 0
+    margin_h: 0
+    scale_factor: 1.0

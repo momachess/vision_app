@@ -1,0 +1,46 @@
+recipe:
+  name: "default_recipe"
+  version: "1.0"
+
+inspection:
+  threshold_intensity: 90
+
+measurements:
+  - id: "Body Diameter"
+    algo: mean_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+  - id: "Collar Diameter"
+    algo: max_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+  - id: "Neck Diameter"
+    algo: min_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+
+supervisors:
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements: "Body Diameter, Collar Diameter, Neck Diameter"
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements: "Body Diameter, Collar Diameter, Neck Diameter"
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements: "Body Diameter, Collar Diameter, Neck Diameter"

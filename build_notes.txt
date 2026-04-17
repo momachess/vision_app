@@ -1,0 +1,52 @@
+Build notes (Visual Studio / cl.exe)
+
+Files:
+  win32_main.c
+  app.c
+  camera.c
+  inspection.c
+  common.h
+  config.h
+  camera.h
+  camera_sim.c
+  camera_sapera.c
+  plc.h
+  plc_sim.c     (used when USE_HILSCHER=0)
+  plc_hilscher.c (used when USE_HILSCHER=1)
+
+Suggested settings:
+  - C11 or later
+  - Link: user32.lib gdi32.lib
+
+To use Sapera SDK:
+  - Set USE_SAPERA=1
+  - TIFF simulation uses libtiff (camera_sim.c); configure LIBTIFF_INCLUDE/LIBTIFF_LIB
+  - For hardware camera, set camera_backend: sapera in config.yaml and implement camera_sapera.c
+  - Camera backends use a function-pointer API; both backends expose the same open/acquire/close signatures
+
+Multi-camera:
+  - Set num_cameras up to MAX_CAMERAS in config.yaml
+  - Set camera_backend to sim or sapera in config.yaml
+  - Simulation looks for images in images\cam1, images\cam2, ...\camN
+  - Default width/height/frames are set in config.yaml
+  - Composed image height = frame_height * frames_per_image (stacked vertically)
+  - Frame buffers are preallocated on Start and released on Stop
+  - UI displays frame 0 as 32-bit BGRA
+
+YAML config:
+  - Edit config.yaml to change runtime parameters without rebuilding
+  - Measurement parameters are in recipes\*.yaml
+  - Loaded at startup; if missing, defaults are used
+  - num_contexts is in config.yaml; recipe defines measurement IDs and context measurement lists
+  - threshold_intensity scales the 5-tap gradient threshold for width measurement
+  - Measurements are defined once in recipes\*.yaml (measurementN_* with unique IDs)
+  - Contexts reference measurements by ID using contextN_measurements
+  - Algorithms are defined once (algoN_*), and measurements link to an algo via measurementN_algo
+  - Algo types supported: width, mean, min_distance, max_distance, edge_lines
+  - Batch state is persisted to batch_state.yaml
+  - Shift state is persisted to shift_state.yaml
+  - Shift changes and batch close events append rows to shift_history.txt
+
+To use Hilscher Profinet:
+  - Set USE_HILSCHER=1 and implement plc_hilscher.c
+

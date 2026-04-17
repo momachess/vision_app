@@ -1,0 +1,110 @@
+recipe:
+  name: "default_recipe"
+  version: "1.0"
+
+inspection:
+  threshold_intensity: 90
+
+measurements:
+  - unique_id: "body_diameter"
+    id: "Body Diameter"
+    algo: mean_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+  - unique_id: "rim_diameter"
+    id: "Rim Diameter"
+    algo: max_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+  - unique_id: "neck_diameter"
+    id: "Neck Diameter"
+    algo: min_distance
+    roi_x: 7
+    roi_y: 768
+    roi_w: 2432
+    roi_h: 32
+    min: 1000
+    max: 1600
+
+gauges:
+  - name: "Gauge 1"
+    enabled: 0
+  - name: "Gauge 2"
+    enabled: 0
+  - name: "Gauge 3"
+    enabled: 0
+  - name: "Gauge 4"
+    enabled: 0
+  - name: "Gauge 5"
+    enabled: 0
+  - name: "Gauge 6"
+    enabled: 0
+  - name: "Gauge 7"
+    enabled: 0
+  - name: "Gauge 8"
+    enabled: 0
+  - name: "Gauge 9"
+    enabled: 0
+  - name: "Gauge 10"
+    enabled: 0
+  - name: "Gauge 11"
+    enabled: 0
+  - name: "Gauge 12"
+    enabled: 0
+  - name: "Gauge 13"
+    enabled: 0
+  - name: "Gauge 14"
+    enabled: 0
+  - name: "Gauge 15"
+    enabled: 0
+  - name: "Gauge 16"
+    enabled: 0
+
+supervisors:
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements:
+      - unique_id: "body_diameter"
+        status: active
+        rejection: active
+      - unique_id: "rim_diameter"
+        status: active
+        rejection: active
+      - unique_id: "neck_diameter"
+        status: active
+        rejection: active
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements:
+      - unique_id: "body_diameter"
+        status: active
+        rejection: active
+      - unique_id: "rim_diameter"
+        status: active
+        rejection: active
+      - unique_id: "neck_diameter"
+        status: active
+        rejection: active
+  - ref_enabled: 1
+    ref_type: vial
+    ref_row_offset: 768
+    measurements:
+      - unique_id: "body_diameter"
+        status: active
+        rejection: active
+      - unique_id: "rim_diameter"
+        status: active
+        rejection: active
+      - unique_id: "neck_diameter"
+        status: active
+        rejection: active

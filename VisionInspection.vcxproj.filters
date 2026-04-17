@@ -1,0 +1,234 @@
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>c;cc;cpp;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4B04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Header Files\app">
+      <UniqueIdentifier>{f5d85657-1951-49de-bf7f-f79abc33b6d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\core">
+      <UniqueIdentifier>{e66e43f3-af26-4ca8-9343-0fcd4c867f66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\report">
+      <UniqueIdentifier>{01941d34-ae36-4041-b36c-d030372b7670}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\backend">
+      <UniqueIdentifier>{a05fd000-a1f9-4c88-a0a8-cda788e57dec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\app">
+      <UniqueIdentifier>{212a19b8-51f4-4dba-aac8-50863dad0800}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\core">
+      <UniqueIdentifier>{c7e10f9e-8a71-48c9-a65b-7b17ea3c7fbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\backend">
+      <UniqueIdentifier>{eefebf2d-0aae-4dd5-b563-3b7c6650fa4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\report">
+      <UniqueIdentifier>{23faaa16-db67-4af3-80c7-91c5b33dcd76}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="app.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="verification_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="app_cycle_snapshot.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="app_gauge.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="batch.c">
+      <Filter>Source Files\report</Filter>
+    </ClCompile>
+    <ClCompile Include="camera_sapera.c">
+      <Filter>Source Files\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="camera_sim.c">
+      <Filter>Source Files\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="camera_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="recording_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="thread_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="gauge_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="log.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="config_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="recipe_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="algos.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="inspection_context.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="plc.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="plc_hilscher.c">
+      <Filter>Source Files\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="plc_sim.c">
+      <Filter>Source Files\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="render.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="shift.c">
+      <Filter>Source Files\report</Filter>
+    </ClCompile>
+    <ClCompile Include="shift_report.c">
+      <Filter>Source Files\report</Filter>
+    </ClCompile>
+    <ClCompile Include="win32_main.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="app_pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="batch_certificate.c">
+      <Filter>Source Files\report</Filter>
+    </ClCompile>
+    <ClCompile Include="d2d_renderer.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="calibration_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="yaml_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="standard_measurements.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="supervisor_types.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="supervisor_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="algo_registry.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="app.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="verification_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="app_cycle_snapshot.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="app_gauge.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="batch.h">
+      <Filter>Header Files\report</Filter>
+    </ClInclude>
+    <ClInclude Include="common.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="config.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="config_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="recipe_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="algos.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inspection_context.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="render.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="shift.h">
+      <Filter>Header Files\report</Filter>
+    </ClInclude>
+    <ClInclude Include="shift_report.h">
+      <Filter>Header Files\report</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="camera_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="recording_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="thread_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="gauge_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="log.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="plc.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="app_pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="batch_certificate.h">
+      <Filter>Header Files\report</Filter>
+    </ClInclude>
+    <ClInclude Include="d2d_renderer.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="calibration_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="yaml_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="standard_measurements.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="supervisor_types.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="supervisor_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="algo_registry.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="build_notes.txt" />
+    <None Include="config.yaml" />
+    <None Include="recipes\default_recipe.yaml" />
+  </ItemGroup>
+</Project>
