@@ -51,6 +51,9 @@
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IntDir>$(SolutionDir)$(Platform)\$(ProjectName)$(Configuration)\</IntDir>
+  </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -121,73 +124,73 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="app_pch.cpp">
+    <ClCompile Include="source\algos.c" />
+    <ClCompile Include="source\algo_registry.c" />
+    <ClCompile Include="source\app.c" />
+    <ClCompile Include="source\app_cycle_snapshot.c" />
+    <ClCompile Include="source\app_gauge.c" />
+    <ClCompile Include="source\app_pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
     </ClCompile>
-    <ClCompile Include="win32_main.c" />
-    <ClCompile Include="app.c" />
-    <ClCompile Include="verification_runtime.c" />
-    <ClCompile Include="app_cycle_snapshot.c" />
-    <ClCompile Include="app_gauge.c" />
-    <ClCompile Include="calibration_runtime.c" />
-    <ClCompile Include="camera.c" />
-    <ClCompile Include="camera_runtime.c" />
-    <ClCompile Include="recording_runtime.c" />
-    <ClCompile Include="thread_runtime.c" />
-    <ClCompile Include="gauge_runtime.c" />
-    <ClCompile Include="log.c" />
-    <ClCompile Include="batch.c" />
-    <ClCompile Include="batch_certificate.c" />
-    <ClCompile Include="d2d_renderer.c" />
-    <ClCompile Include="render.c" />
-    <ClCompile Include="shift.c" />
-    <ClCompile Include="shift_report.c" />
-    <ClCompile Include="algos.c" />
-    <ClCompile Include="inspection_context.c" />
-    <ClCompile Include="camera_sim.c" />
-    <ClCompile Include="camera_sapera.c" />
-    <ClCompile Include="plc.c" />
-    <ClCompile Include="plc_sim.c" />
-    <ClCompile Include="plc_hilscher.c" />
-    <ClCompile Include="config_runtime.c" />
-    <ClCompile Include="yaml_runtime.c" />
-    <ClCompile Include="recipe_runtime.c" />
-    <ClCompile Include="standard_measurements.c" />
-    <ClCompile Include="supervisor_types.c" />
-    <ClCompile Include="supervisor_runtime.c" />
-    <ClCompile Include="algo_registry.c" />
+    <ClCompile Include="source\batch.c" />
+    <ClCompile Include="source\batch_certificate.c" />
+    <ClCompile Include="source\calibration_runtime.c" />
+    <ClCompile Include="source\camera.c" />
+    <ClCompile Include="source\camera_runtime.c" />
+    <ClCompile Include="source\camera_sapera.c" />
+    <ClCompile Include="source\camera_sim.c" />
+    <ClCompile Include="source\config_runtime.c" />
+    <ClCompile Include="source\d2d_renderer.c" />
+    <ClCompile Include="source\gauge_runtime.c" />
+    <ClCompile Include="source\inspection_context.c" />
+    <ClCompile Include="source\log.c" />
+    <ClCompile Include="source\plc.c" />
+    <ClCompile Include="source\plc_hilscher.c" />
+    <ClCompile Include="source\plc_sim.c" />
+    <ClCompile Include="source\recipe_runtime.c" />
+    <ClCompile Include="source\recording_runtime.c" />
+    <ClCompile Include="source\render.c" />
+    <ClCompile Include="source\shift.c" />
+    <ClCompile Include="source\shift_report.c" />
+    <ClCompile Include="source\standard_measurements.c" />
+    <ClCompile Include="source\supervisor_runtime.c" />
+    <ClCompile Include="source\supervisor_types.c" />
+    <ClCompile Include="source\thread_runtime.c" />
+    <ClCompile Include="source\verification_runtime.c" />
+    <ClCompile Include="source\win32_main.c" />
+    <ClCompile Include="source\yaml_runtime.c" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="app.h" />
-    <ClInclude Include="verification_runtime.h" />
-    <ClInclude Include="app_cycle_snapshot.h" />
-    <ClInclude Include="app_gauge.h" />
-    <ClInclude Include="app_pch.h" />
-    <ClInclude Include="batch.h" />
-    <ClInclude Include="batch_certificate.h" />
-    <ClInclude Include="d2d_renderer.h" />
-    <ClInclude Include="shift.h" />
-    <ClInclude Include="shift_report.h" />
-    <ClInclude Include="camera.h" />
-    <ClInclude Include="camera_runtime.h" />
-    <ClInclude Include="recording_runtime.h" />
-    <ClInclude Include="thread_runtime.h" />
-    <ClInclude Include="gauge_runtime.h" />
-    <ClInclude Include="log.h" />
-    <ClInclude Include="common.h" />
-    <ClInclude Include="config.h" />
-    <ClInclude Include="calibration_runtime.h" />
-    <ClInclude Include="config_runtime.h" />
-    <ClInclude Include="yaml_runtime.h" />
-    <ClInclude Include="recipe_runtime.h" />
-    <ClInclude Include="standard_measurements.h" />
-    <ClInclude Include="supervisor_types.h" />
-    <ClInclude Include="supervisor_runtime.h" />
-    <ClInclude Include="algo_registry.h" />
-    <ClInclude Include="algos.h" />
-    <ClInclude Include="inspection_context.h" />
-    <ClInclude Include="plc.h" />
-    <ClInclude Include="render.h" />
+    <ClInclude Include="source\algos.h" />
+    <ClInclude Include="source\algo_registry.h" />
+    <ClInclude Include="source\app.h" />
+    <ClInclude Include="source\app_cycle_snapshot.h" />
+    <ClInclude Include="source\app_gauge.h" />
+    <ClInclude Include="source\app_pch.h" />
+    <ClInclude Include="source\batch.h" />
+    <ClInclude Include="source\batch_certificate.h" />
+    <ClInclude Include="source\calibration_runtime.h" />
+    <ClInclude Include="source\camera.h" />
+    <ClInclude Include="source\camera_runtime.h" />
+    <ClInclude Include="source\common.h" />
+    <ClInclude Include="source\config.h" />
+    <ClInclude Include="source\config_runtime.h" />
+    <ClInclude Include="source\d2d_renderer.h" />
+    <ClInclude Include="source\gauge_runtime.h" />
+    <ClInclude Include="source\inspection_context.h" />
+    <ClInclude Include="source\log.h" />
+    <ClInclude Include="source\plc.h" />
+    <ClInclude Include="source\recipe_runtime.h" />
+    <ClInclude Include="source\recording_runtime.h" />
+    <ClInclude Include="source\render.h" />
+    <ClInclude Include="source\shift.h" />
+    <ClInclude Include="source\shift_report.h" />
+    <ClInclude Include="source\standard_measurements.h" />
+    <ClInclude Include="source\supervisor_runtime.h" />
+    <ClInclude Include="source\supervisor_types.h" />
+    <ClInclude Include="source\thread_runtime.h" />
+    <ClInclude Include="source\verification_runtime.h" />
+    <ClInclude Include="source\yaml_runtime.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="config.yaml" />

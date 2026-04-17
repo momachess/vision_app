@@ -34,196 +34,196 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="app.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="verification_runtime.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="app_cycle_snapshot.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="app_gauge.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="batch.c">
-      <Filter>Source Files\report</Filter>
-    </ClCompile>
-    <ClCompile Include="camera_sapera.c">
-      <Filter>Source Files\backend</Filter>
-    </ClCompile>
-    <ClCompile Include="camera_sim.c">
-      <Filter>Source Files\backend</Filter>
-    </ClCompile>
-    <ClCompile Include="camera.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="camera_runtime.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="recording_runtime.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="thread_runtime.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="gauge_runtime.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="log.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="config_runtime.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="recipe_runtime.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="algos.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="inspection_context.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="plc.c">
-      <Filter>Source Files\core</Filter>
-    </ClCompile>
-    <ClCompile Include="plc_hilscher.c">
-      <Filter>Source Files\backend</Filter>
-    </ClCompile>
-    <ClCompile Include="plc_sim.c">
-      <Filter>Source Files\backend</Filter>
-    </ClCompile>
-    <ClCompile Include="render.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="shift.c">
-      <Filter>Source Files\report</Filter>
-    </ClCompile>
-    <ClCompile Include="shift_report.c">
-      <Filter>Source Files\report</Filter>
-    </ClCompile>
-    <ClCompile Include="win32_main.c">
-      <Filter>Source Files\app</Filter>
-    </ClCompile>
-    <ClCompile Include="app_pch.cpp">
+    <ClCompile Include="source\app_pch.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="batch_certificate.c">
+    <ClCompile Include="source\app.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\app_cycle_snapshot.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\app_gauge.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\calibration_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\config_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\d2d_renderer.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\recipe_runtime.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\render.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\standard_measurements.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\supervisor_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\supervisor_types.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\verification_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\win32_main.c">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="source\yaml_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\algo_registry.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\algos.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camera.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\camera_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\gauge_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\inspection_context.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\log.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\plc.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\recording_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\thread_runtime.c">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="source\batch.c">
       <Filter>Source Files\report</Filter>
     </ClCompile>
-    <ClCompile Include="d2d_renderer.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\batch_certificate.c">
+      <Filter>Source Files\report</Filter>
     </ClCompile>
-    <ClCompile Include="calibration_runtime.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\shift.c">
+      <Filter>Source Files\report</Filter>
     </ClCompile>
-    <ClCompile Include="yaml_runtime.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\shift_report.c">
+      <Filter>Source Files\report</Filter>
     </ClCompile>
-    <ClCompile Include="standard_measurements.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\camera_sapera.c">
+      <Filter>Source Files\backend</Filter>
     </ClCompile>
-    <ClCompile Include="supervisor_types.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\camera_sim.c">
+      <Filter>Source Files\backend</Filter>
     </ClCompile>
-    <ClCompile Include="supervisor_runtime.c">
-      <Filter>Source Files\app</Filter>
+    <ClCompile Include="source\plc_hilscher.c">
+      <Filter>Source Files\backend</Filter>
     </ClCompile>
-    <ClCompile Include="algo_registry.c">
-      <Filter>Source Files\core</Filter>
+    <ClCompile Include="source\plc_sim.c">
+      <Filter>Source Files\backend</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="app.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="verification_runtime.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="app_cycle_snapshot.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="app_gauge.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="batch.h">
-      <Filter>Header Files\report</Filter>
-    </ClInclude>
-    <ClInclude Include="common.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="config.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="config_runtime.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="recipe_runtime.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="algos.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="inspection_context.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="render.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="shift.h">
-      <Filter>Header Files\report</Filter>
-    </ClInclude>
-    <ClInclude Include="shift_report.h">
-      <Filter>Header Files\report</Filter>
-    </ClInclude>
-    <ClInclude Include="camera.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="camera_runtime.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="recording_runtime.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="thread_runtime.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="gauge_runtime.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="log.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="plc.h">
-      <Filter>Header Files\core</Filter>
-    </ClInclude>
-    <ClInclude Include="app_pch.h">
+    <ClInclude Include="source\app_pch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="batch_certificate.h">
+    <ClInclude Include="source\algo_registry.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\algos.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camera.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\camera_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\common.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\gauge_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\inspection_context.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\log.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\plc.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\recording_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\thread_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\calibration_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\d2d_renderer.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\standard_measurements.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\supervisor_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\supervisor_types.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\verification_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\yaml_runtime.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="source\app.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\app_cycle_snapshot.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\app_gauge.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\config.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\config_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\recipe_runtime.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\render.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="source\batch.h">
       <Filter>Header Files\report</Filter>
     </ClInclude>
-    <ClInclude Include="d2d_renderer.h">
-      <Filter>Header Files\app</Filter>
+    <ClInclude Include="source\batch_certificate.h">
+      <Filter>Header Files\report</Filter>
     </ClInclude>
-    <ClInclude Include="calibration_runtime.h">
-      <Filter>Header Files\app</Filter>
+    <ClInclude Include="source\shift.h">
+      <Filter>Header Files\report</Filter>
     </ClInclude>
-    <ClInclude Include="yaml_runtime.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="standard_measurements.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="supervisor_types.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="supervisor_runtime.h">
-      <Filter>Header Files\app</Filter>
-    </ClInclude>
-    <ClInclude Include="algo_registry.h">
-      <Filter>Header Files\core</Filter>
+    <ClInclude Include="source\shift_report.h">
+      <Filter>Header Files\report</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
